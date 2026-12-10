@@ -1,3 +1,4 @@
+# Here I include some function
 import numpy as np
 
 # Reads numerical data from a file and returns it as a NumPy array.
