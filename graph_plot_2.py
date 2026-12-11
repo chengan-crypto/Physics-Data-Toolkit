@@ -4,7 +4,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # read data from data.txt
-data = np.genfromtxt("data.txt", dtype='float', delimiter=',', skip_header=0)
+data = np.genfromtxt("data_1.txt", dtype='float', delimiter=',', skip_header=0)
 
 # get all data from the text
 x = data[:, 0]
