@@ -1,5 +1,5 @@
 # It is a further graph_plot_3 python that includes the drawing of best-fit line,
-# and determine chi-square, gradient, y-intercpet
+# and determine chi-square and reduced chi-square, gradient, y-intercept
 # and the uncertainty of gradient and y-intercept
 
 import numpy as np
@@ -55,10 +55,11 @@ plt.show()
 std_m = np.sqrt(0.05**2/(len(std)*(x2m-xm**2)))
 std_c = np.sqrt((0.05**2*x2m)/(len(std)*(x2m-xm**2)))
 
-# print gradient, y-intercept, G(which is also called chi-square)
+# print gradient, y-intercept, G(which is also called chi-square), and reduced chi-square
 print("gradient is:", m)
 print("y-intercept is:", c)
 print("chi-square is:", G)
+print("reduced chi-square is:", G/(len(std)-2))
 
 # print uncertainty of m and c
 print("standard deviation of m:", std_m)
